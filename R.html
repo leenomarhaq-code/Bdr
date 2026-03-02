@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday 🎂</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1e1e2f, #0f0f1a);
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  position: relative;
+}
+
+h1 {
+  font-size: 3rem;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  animation: fadeIn 2s ease forwards;
+}
+
+.typewriter {
+  font-size: 1.3rem;
+  opacity: 0;
+  animation: typing 4s steps(40,end) forwards, blink 1s infinite;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 2px solid white;
+  width: 0;
+  margin: auto;
+}
+
+@keyframes typing {
+  to { width: 320px; opacity: 1; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.cake {
+  position: relative;
+  width: 220px;
+  height: 140px;
+  margin: 40px auto;
+  animation: float 3s ease-in-out infinite;
+}
+
+.layer {
+  position: absolute;
+  width: 100%;
+  height: 50px;
+  border-radius: 15px;
+}
+
+.layer1 { background: #ff6f91; bottom: 0; }
+.layer2 { background: #ff9671; bottom: 35px; width: 90%; left: 5%; }
+.layer3 { background: #ffc75f; bottom: 70px; width: 80%; left: 10%; }
+
+.candle {
+  position: absolute;
+  width: 12px;
+  height: 35px;
+  background: white;
+  top: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 3px;
+}
+
+.flame {
+  width: 14px;
+  height: 14px;
+  background: gold;
+  border-radius: 50%;
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: flicker 0.6s infinite alternate;
+  box-shadow: 0 0 25px gold;
+}
+
+@keyframes flicker {
+  from { transform: translateX(-50%) scale(1); }
+  to { transform: translateX(-50%) scale(1.3); }
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.confetti span {
+  position: absolute;
+  width: 8px;
+  height: 14px;
+  background: #ff4b5c;
+  top: -20px;
+  animation: fall 4s linear infinite;
+}
+
+.confetti span:nth-child(2){ left:20%; background:#ffd166; animation-delay:1s;}
+.confetti span:nth-child(3){ left:40%; background:#06d6a0; animation-delay:2s;}
+.confetti span:nth-child(4){ left:60%; background:#118ab2; animation-delay:1.5s;}
+.confetti span:nth-child(5){ left:80%; background:#ef476f; animation-delay:0.5s;}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from { opacity:0; transform: translateY(-20px); }
+  to { opacity:1; transform: translateY(0); }
+}
+
+.name {
+  margin-top: 10px;
+  font-size: 1.6rem;
+  color: #ffd166;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="confetti">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<div class="container">
+  <h1>Happy Birthday 🎂</h1>
+
+  <div class="cake">
+    <div class="layer layer1"></div>
+    <div class="layer layer2"></div>
+    <div class="layer layer3"></div>
+    <div class="candle"><div class="flame"></div></div>
+  </div>
+
+  <div class="typewriter">Wishing you a year full of happiness ✨</div>
+  <div class="name">Riri 💗</div>
+</div>
+
+</body>
+</html>
