@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday 🎂</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  font-family: "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  color: #fff;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.cake {
+  position: relative;
+  width: 200px;
+  height: 120px;
+  margin: auto;
+}
+
+.layer {
+  position: absolute;
+  width: 200px;
+  height: 60px;
+  border-radius: 10px;
+}
+
+.layer-bottom {
+  background: #ff6f91;
+  bottom: 0;
+}
+
+.layer-middle {
+  background: #ff9671;
+  bottom: 40px;
+  width: 180px;
+  left: 10px;
+}
+
+.layer-top {
+  background: #ffc75f;
+  bottom: 80px;
+  width: 160px;
+  left: 20px;
+}
+
+.candle {
+  position: absolute;
+  width: 10px;
+  height: 30px;
+  background: #fff;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+
+.flame {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: gold;
+  border-radius: 50%;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: flicker 0.8s infinite alternate;
+  box-shadow: 0 0 20px gold;
+}
+
+@keyframes flicker {
+  from { transform: translateX(-50%) scale(1); opacity: 1; }
+  to { transform: translateX(-50%) scale(1.2); opacity: 0.7; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+.name {
+  color: white;
+  font-size: 2rem;
+  margin-top: 15px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Happy Birthday 🎉</h1>
+
+  <div class="cake">
+    <div class="layer layer-bottom"></div>
+    <div class="layer layer-middle"></div>
+    <div class="layer layer-top"></div>
+
+    <div class="candle">
+      <div class="flame"></div>
+    </div>
+  </div>
+
+  <div class="name">To: Riri 💗</div>
+</div>
+
+</body>
+</html>
